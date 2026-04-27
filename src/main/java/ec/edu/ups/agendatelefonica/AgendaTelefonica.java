@@ -17,20 +17,6 @@ import java.util.Scanner;
 public class AgendaTelefonica {
 
     public static void main(String[] args) {
-//        Date fechaNacimiento = new Date(2000, 0, 15);
-//        Persona personaUno = new Persona("0101010", "Juan Luis", fechaNacimiento);
-//        OperadoraTelefonica operadoraUno = new OperadoraTelefonica(1, "Claro");
-//        Telefono telefonoUno = new Telefono(992334245, "Movil", personaUno, operadoraUno);
-//        //imprimir atributos telefono
-//
-//        System.out.println("Datos");
-//        System.out.println("Nombre" + personaUno.getNombre());
-//        System.out.println("Cedula: " + personaUno.getCedula());
-//        System.out.println("Fecha Nacimiento: " + personaUno.getFechaNacimiento());
-//        System.out.println();
-//
-//        System.out.println(telefonoUno);
-
         //manejo Listas de Java
         ArrayList<OperadoraTelefonica> operadoras = new ArrayList();
         Scanner entrada = new Scanner(System.in);
