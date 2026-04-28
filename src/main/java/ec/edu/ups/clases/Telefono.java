@@ -9,6 +9,7 @@ package ec.edu.ups.clases;
  * @author mateo
  */
 public class Telefono {
+
     private int numero;
     private String tipo;
     //Los siguientes atributos se crean a partir de las relaciones del diagrama
@@ -20,6 +21,13 @@ public class Telefono {
         this.tipo = tipo;
         this.unaPersona = unaPersona;
         this.unaOperadora = unaOperadora;
+    }
+
+    public Telefono(int numero, String tipo) {
+        //buscar persona en la lista de personas
+        this.numero = numero;
+        this.tipo = tipo;
+
     }
 
     public int getNumero() {
@@ -53,16 +61,22 @@ public class Telefono {
     public void setUnaOperadora(OperadoraTelefonica unaOperadora) {
         this.unaOperadora = unaOperadora;
     }
+//    @Override
+//   public String toString (){
+//       String resultado = "Datos del telefono:  \n";
+//       resultado+="Numero de telefono: "+numero+ "\n";
+//       resultado+="Tipo de telefono:"+ tipo+ "\n";
+//       resultado+=unaPersona+"\n";
+//       resultado+="operadora: "+ unaOperadora + "\n";
+//       
+//       return resultado;
+//               
+//   }
+
     @Override
-   public String toString (){
-       String resultado = "Datos del telefono:  \n";
-       resultado+="Numero de telefono: "+numero+ "\n";
-       resultado+="Tipo de telefono:"+ tipo+ "\n";
-       resultado+=unaPersona+"\n";
-       resultado+="operadora: "+ unaOperadora + "\n";
-       
-       return resultado;
-               
-   }
-    
+    public String toString() {
+        return "Numero de telefono: " + numero+ "\nTipo de telefono: " + tipo;
+
+    }
+
 }
